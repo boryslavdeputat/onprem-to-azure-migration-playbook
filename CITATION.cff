@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it.
+title: "onprem-to-azure-migration-playbook"
+type: software
+authors:
+  - family-names: Deputat
+    given-names: Boryslav
+    email: info@boryslavdeputat.com
+repository-code: "https://github.com/boryslavdeputat/onprem-to-azure-migration-playbook"
+url: "https://github.com/boryslavdeputat/onprem-to-azure-migration-playbook"
+license: MIT
+keywords:
+  - boryslav-deputat
+  - cloud
+  - sre
