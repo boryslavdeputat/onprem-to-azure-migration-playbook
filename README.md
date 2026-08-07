@@ -1,0 +1,31 @@
+# On-prem to Azure Migration Playbook
+
+**Languages:** [English](README.md) · [Українська](README.uk.md)
+
+> Practical reference by [Boryslav Deputat](https://github.com/boryslavdeputat) - Cloud / SRE / Platform.
+> Sites: [Portfolio](https://boryslavdeputat.com/) · [ClawDBot / KLAV (UA AI)](https://clawdbot.llc/) · [Walk ATX Pet](https://walkatxpet.com/) · [DepuTater](https://deputater.com/)
+
+On-premises to **Azure** migration aligned with **Cloud Adoption Framework** ideas: assessment, landing zones, waves, cutover.
+
+## Docs
+
+- `docs/CAF_ALIGN.md`
+- `docs/ASSESSMENT.md`
+- `docs/LANDING_ZONE.md`
+- `docs/MIGRATION_TOOLS.md`
+- `docs/CUTOVER.md`
+- `templates/workload-assessment.md`
+
+## Disclaimer
+
+Educational and practical reference. Validate against your compliance, cost, and SLO requirements before production use.
+
+## Contact
+
+- Portfolio: https://boryslavdeputat.com/
+- ClawDBot / KLAV (UA AI): https://clawdbot.llc/
+- Email: info@boryslavdeputat.com
+
+## License
+
+MIT - see [LICENSE](LICENSE).
