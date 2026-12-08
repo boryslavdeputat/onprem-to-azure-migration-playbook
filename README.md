@@ -7,6 +7,10 @@
 
 On-premises to **Azure** migration aligned with **Cloud Adoption Framework** ideas: assessment, landing zones, waves, cutover.
 
+## 2027 update
+
+The 2027 update revisits CAF waves for AI readiness, with a data readiness gate before AI waves, a landing zone pattern for AI workloads, and FinOps controls for model spend after migration. It also covers AI-assisted discovery and assessment, GPU quota lead times, and private endpoints for model endpoints. See [docs/2027-update.md](docs/2027-update.md).
+
 ## Docs
 
 - `docs/CAF_ALIGN.md`
